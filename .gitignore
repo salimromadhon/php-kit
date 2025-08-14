@@ -1,0 +1,4 @@
+/vendor/
+composer.lock
+/tink/
+.DS_Store
